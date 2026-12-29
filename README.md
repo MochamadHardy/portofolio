@@ -1,75 +1,67 @@
-# Portfolio Mochamad Hardy - Fullstack Developer
+# Website Portofolio Pribadi — Mochamad Hardy
 
-Portfolio web personal modern, interaktif, dan berperforma tinggi dengan tema **Dark & Light Mode**, efek 3D tilt, live message preview, screenshot lightbox, dan teroptimasi penuh untuk skor tinggi di **Google PageSpeed Insights** (Desktop & Mobile).
+Repository ini berisi source code **website portofolio pribadi** milik **Mochamad Hardy** (Fullstack Web Developer), yang dibangun menggunakan HTML5, CSS3, dan Vanilla JavaScript dengan fokus pada tampilan modern, responsif di semua ukuran layar, serta performa tinggi.
 
----
-
-## 🚀 Fitur Interaktif & Keunggulan
-
-1. **Top Reading Progress Bar**:
-   - Indikator bar tipis bercahaya di bagian atas navigasi yang melacak kedalaman scroll secara real-time.
-2. **Hero Dynamic Typewriter Effect**:
-   - Teks berganti dinamis mengetik keahlian utama (*Fullstack Web Developer*, *Laravel & Vue.js Specialist*, *Python Flask & MySQL Architect*, dsb.) dengan kursor berkedip.
-3. **Animated Number Counter**:
-   - Angka statistik (*Tahun Pengalaman, Teknologi Modern, Komitmen Kualitas*) beranimasi menghitung naik secara otomatis saat di-scroll ke viewport.
-4. **Efek 3D Tilt & Magnetic Cursor Spotlight**:
-   - Kartu proyek, keahlian, dan bingkai foto bergerak mengikuti arah kursor mouse (perspektif 3D) dengan efek pantulan cahaya *radial spotlight* (gaya Linear / Vercel).
-5. **Interactive Project Screenshot Lightbox / Modal**:
-   - Mengklik mockup proyek akan membuka modal layar penuh beresolusi tinggi dengan informasi proyek, tombol kunjungi live, dan tombol tutup (`Esc` atau backdrop click).
-6. **Live WhatsApp Message Previewer & Character Counter**:
-   - Formulir kontak dilengkapi gelembung chat WhatsApp interaktif yang langsung menampilkan format pesan secara real-time saat pengunjung mengetik nama, email, dan pesan.
-   - Penghitung karakter dinamis (`0 / 500`) dengan peringatan batas aman.
-7. **Filter Proyek & Keahlian Dinamis**:
-   - Filter kartu proyek (Semua, Proyek Klien, Flask, Laravel, Fullstack) dan filter kategori keahlian secara instan tanpa reload halaman.
-8. **Dark & Light Mode Switcher**:
-   - Beralih tema gelap & terang dengan palet kontras tinggi yang nyaman di mata, tersimpan permanen di `localStorage`.
-9. **Google Tag Manager & Google Analytics (High Performance)**:
-   - Terintegrasi dengan Google Tag Manager (`GTM-TJZDMDJW`) dan Google Analytics 4 (`G-3TE4WCCKDZ`) dengan arsitektur non-blocking idle loading sehingga tidak menghambat render awal di perangkat mobile.
-10. **Aksi Cepat & Micro-interactions**:
-   - Efek gelombang air (*ripple effect*) pada setiap tombol saat diklik.
-   - Tombol salin email satu klik (*Copy to Clipboard*) dengan animasi tanda centang hijau "Tersalin!".
-   - Pengiriman formulir langsung membuka chat WhatsApp tujuan (`+62 815-7369-2697`).
+🌐 **Live Website:** [https://mochamadhardy.github.io/portofolio/](https://mochamadhardy.github.io/portofolio/)
 
 ---
 
-## ⚡ Optimasi Performa Mobile (Google PageSpeed Insights)
+## 👨‍💻 Tentang Website Ini
 
-- **Kompresi Gambar Modern (WebP)**: Mengurangi beban payload gambar dari ~2.4 MB menjadi hanya ~146 KB (penghematan > 90%).
-- **Non-blocking Fonts & CSS**: Google Fonts dan Font Awesome dimuat asinkron (`media="print" onload="this.media='all'"`) dengan `display=swap`.
-- **Zero Layout-Thrashing**: Scroll listener dioptimalkan menggunakan `requestAnimationFrame` dan ScrollSpy ditenagai `IntersectionObserver`.
-- **Aset Ter-minifikasi**: Menggunakan `style.min.css` dan `main.min.js` untuk kecepatan transfer data.
+Website ini digunakan sebagai profil profesional dan etalase karya (*showcase*) proyek-proyek web yang telah saya kerjakan, baik proyek klien (*production*) maupun proyek mandiri (*personal project*).
+
+### Proyek yang Ditampilkan
+1. **Garuda Tactical (GARTAC) — Production E-Commerce** *(Live Client Project)*
+   - Platform e-commerce apparel taktis berbasis Python Flask & MySQL dengan integrasi Midtrans, RajaOngkir API, dan sistem Loyalty Points & Tier Membership.
+2. **Multi-Branch Inventory & POS (Point of Sale)** *(Personal Project)*
+   - Sistem manajemen pergudangan & POS multi-cabang menggunakan Laravel, Vue.js 3, dan MySQL.
+3. **DySlowkan Coffee & Beverage — Full-Stack Web App & Admin Panel** *(Personal Project)*
+   - Aplikasi pemesanan kedai kopi full-stack (Customer Storefront & Admin Panel) menggunakan Vue 3, Tailwind CSS v4, Pinia, Laravel 13, Sanctum, dan MySQL.
 
 ---
 
-## 📁 Struktur Direktori & Aset
+## ✨ Fitur Utama Website
+
+- **Responsive Design**: Tampilan rapi dan proporsional di perangkat Desktop, Tablet, maupun Mobile.
+- **Dark & Light Mode**: Pergantian tema gelap dan terang yang tersimpan otomatis di `localStorage`.
+- **Interactive UI**: Efek 3D tilt & cursor spotlight, dynamic typewriter, animated counter, serta scroll progress bar.
+- **Filter Proyek & Keahlian**: Penyaringan kategori proyek dan tech stack secara instan.
+- **Project Preview Lightbox**: Modal pratinjau screenshot proyek resolusi penuh.
+- **Kontak Terintegrasi WhatsApp**: Formulir pesan dengan *live preview* gelembung chat WhatsApp dan tombol salin email cepat.
+- **Optimasi Performa**: Gambar berformat WebP dengan fallback PNG/JPEG, aset CSS/JS ter-minifikasi, serta pemuatan font dan analytics yang non-blocking.
+
+---
+
+## 📁 Struktur Direktori
 
 ```text
 portofolio/
-├── index.html               # Struktur halaman utama (Semantik HTML5)
-├── README.md                # Dokumentasi proyek
+├── index.html               # Halaman utama portofolio
+├── README.md                # Informasi & dokumentasi repository
 └── assets/
-    ├── style.css            # Stylesheet utama (unminified)
-    ├── style.min.css        # Stylesheet terkompresi produksi
-    ├── main.js              # Script utama (unminified)
-    ├── main.min.js          # Script terkompresi produksi
-    └── images/              # Aset foto & screenshot (WebP + fallback PNG/JPEG)
+    ├── style.css            # Stylesheet utama
+    ├── style.min.css        # Stylesheet terkompresi (produksi)
+    ├── main.js              # Script interaktivitas utama
+    ├── main.min.js          # Script terkompresi (produksi)
+    └── images/              # Aset foto & screenshot proyek (WebP + PNG/JPEG)
         ├── dys.webp / dys.jpeg
+        ├── dyslowkan.webp / dyslowkan.png
         ├── garuda-tac.webp / garuda-tac.png
         └── pos-inventory.webp / pos-inventory.png
 ```
 
 ---
 
-## 🛠️ Menjalankan Proyek Secara Lokal
+## 🛠️ Menjalankan Secara Lokal
 
-Cukup buka file `index.html` langsung di browser, atau jalankan server lokal:
+Buka file `index.html` langsung di browser, atau jalankan server lokal:
 
 ```bash
 # Menggunakan Python
 python -m http.server 8000
 
-# Menggunakan Node.js npx serve
+# Atau menggunakan Node.js
 npx serve .
 ```
 
-Buka `http://localhost:8000` pada browser Anda.
+Lalu buka `http://localhost:8000` di browser.
